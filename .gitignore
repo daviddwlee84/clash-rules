@@ -20,3 +20,6 @@ __pycache__/
 .vscode/
 .cursorindexingignore
 .specstory/
+# BEGIN dev agent-history
+/.cursor/plans
+# END dev agent-history
